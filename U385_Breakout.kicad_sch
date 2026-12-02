@@ -3106,6 +3106,12 @@
 		(uuid "0bfb28a5-0bd8-4543-8528-fa2b023c0ce8")
 	)
 	(junction
+		(at 55.88 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fa55499-44aa-4237-99ea-c2b938356b20")
+	)
+	(junction
 		(at 250.19 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3472,16 +3478,6 @@
 			(type default)
 		)
 		(uuid "2fb5cabc-9417-44c2-a95d-e637c2cf43af")
-	)
-	(wire
-		(pts
-			(xy 55.88 33.02) (xy 55.88 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "319a7300-315e-4554-ba6c-453cf8fb8c36")
 	)
 	(wire
 		(pts
@@ -4155,6 +4151,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 30.48) (xy 55.88 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0d3e2ed-9c33-4abb-88b2-23a345d89c9d")
+	)
+	(wire
+		(pts
 			(xy 86.36 30.48) (xy 96.52 30.48)
 		)
 		(stroke
@@ -4492,6 +4498,16 @@
 			(type default)
 		)
 		(uuid "d014ec4b-31f6-4e40-9566-42ff5dfc74bc")
+	)
+	(wire
+		(pts
+			(xy 55.88 26.67) (xy 55.88 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0d33cd8-7850-48a7-a68e-1db2b729b72f")
 	)
 	(wire
 		(pts
@@ -5582,6 +5598,16 @@
 			(justify right bottom)
 		)
 		(uuid "bda1e526-2ef2-4b6b-b157-00b99ecc1d77")
+	)
+	(label "V3.3"
+		(at 55.88 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c20a08bf-6793-4893-8372-5d05bf81b784")
 	)
 	(label "NRST"
 		(at 161.29 86.36 0)
